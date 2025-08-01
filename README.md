@@ -1,3 +1,7 @@
 <h1 align="center"><b>Hi, I'm Jimmy Hui</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-🚧 Currently building [Morning Commute](https://www.morningcommute.app)
+Currently
+<br>
+🚧 Building [Morning Commute](https://www.morningcommute.app)
+<br>
+🚧 Building [Schooldle](https://v0-wordle-platform-website.vercel.app/)
