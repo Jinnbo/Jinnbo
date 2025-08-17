@@ -2,6 +2,11 @@
 
 Currently
 <br>
-🚧 Building [Morning Commute](https://www.morningcommute.app)
+🚧 Building [whatrueating](https://www.whatrueating.com/)
 <br>
-🚧 Building [Schooldle](https://v0-wordle-platform-website.vercel.app/)
+
+Past Projects
+<br>
+🚧 [Morning Commute](https://www.morningcommute.app)
+<br>
+🚧 [Schooldle](https://v0-wordle-platform-website.vercel.app/)
